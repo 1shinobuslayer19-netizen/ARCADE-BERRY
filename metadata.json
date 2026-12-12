@@ -1,0 +1,6 @@
+{
+  "name": "Sendas del Corazón",
+  "description": "Videojuego romántico de aventuras en 2D con estética pixel art clásica y perspectiva cenital.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-pixel: 'Pixelify Sans', monospace;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #1b1614;
+    color: #f5efe6;
+    overflow-x: hidden;
+  }
+}
+
+.font-pixel {
+  font-family: var(--font-pixel);
+}
+
+.pixelated {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.pixel-frame {
+  background-color: #261e1b;
+  border: 3px solid #755b4b;
+  box-shadow:
+    inset 0 0 0 2px #3c2f29,
+    0 6px 0 #120e0d,
+    0 12px 24px rgba(0, 0, 0, 0.45);
+}
+
+.pixel-btn {
+  font-family: var(--font-pixel);
+  border: 2px solid #e6c9a8;
+  box-shadow: 0 3px 0 #5b2029;
+  transition: transform 80ms ease, box-shadow 80ms ease, background-color 120ms ease;
+}
+
+.pixel-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.pixel-btn:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #5b2029;
+}
